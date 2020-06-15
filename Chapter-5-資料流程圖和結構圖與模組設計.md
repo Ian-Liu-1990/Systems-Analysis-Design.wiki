@@ -38,8 +38,7 @@
 * 旗標:模組間之控制資料或一則訊息
 
 
-(資料來源)[https://hackmd.io/@k139/r1y-9LmK4/%2Fs%2FryKdjLQFV?type=book]
-
+[資料來源](https://hackmd.io/@k139/r1y-9LmK4/%2Fs%2FryKdjLQFV?type=book)
 
 
 
