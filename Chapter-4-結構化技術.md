@@ -68,3 +68,10 @@
 
 [Alpha和Beta測試](https://github.com/Ian-Liu-1990/Testing/wiki/%E8%BB%9F%E9%AB%94%E6%B8%AC%E8%A9%A6:%E5%9C%A8%E8%A6%8F%E5%AE%9A%E7%9A%84%E6%A2%9D%E4%BB%B6%E4%B8%8B%E5%B0%8D%E7%A8%8B%E5%BC%8F%E9%80%B2%E8%A1%8C%E6%93%8D%E4%BD%9C%EF%BC%8C%E4%BB%A5%E7%99%BC%E7%8F%BE%E7%A8%8B%E5%BC%8F%E9%8C%AF%E8%AA%A4%EF%BC%8C%E8%A1%A1%E9%87%8F%E8%BB%9F%E9%AB%94%E5%93%81%E8%B3%AA%EF%BC%8C%E4%B8%A6%E5%B0%8D%E5%85%B6%E6%98%AF%E5%90%A6%E8%83%BD%E6%BB%BF%E8%B6%B3%E8%A8%AD%E8%A8%88%E8%A6%81%E6%B1%82%E9%80%B2%E8%A1%8C%E8%A9%95%E4%BC%B0%E7%9A%84%E9%81%8E%E7%A8%8B)
 ----------------------------------------
+
+##### 由上而下實施(Top-Down Implementation)或由上而下整合測試(Top-Down Integration Test)
+* 由上而下測試
+
+* 由下而上測試
+
+
