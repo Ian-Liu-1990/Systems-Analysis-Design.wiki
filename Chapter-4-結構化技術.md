@@ -1,4 +1,4 @@
-### 結構化分析工具:
+### 結構化分析工具[國營]:
 1. 資料流程圖(Data Flow Diagram)
 2. 資料字典(Data Dictionary)
 3. 決策表(Decision Table)
