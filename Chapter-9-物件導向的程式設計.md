@@ -1,5 +1,5 @@
 ## 物件
-* 定義: 是一個**具有狀態(State)，行為(Behavior)，與辨別(Identity)的實體**或**抽象化概念(Abstract Concept)**，這兩個都可以稱為物件
+* 定義: 是一個**具有狀態(State)，行為(Behavior)，可辨別(Identity)的實體**或**抽象化概念(Abstract Concept)**，這兩個都可以稱為物件
 
 * 組成: 包括
     1. **屬性Attributes**及
