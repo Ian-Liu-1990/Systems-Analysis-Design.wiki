@@ -18,3 +18,20 @@
 ```
   public "abstract" void Hello();
 ```
+
+## 不用允許多重繼承，Interface救心
+* 語法:
+```
+  public interface interfaceName{
+       public abstract void Hello();
+       public abstract void World();
+}
+```
+* 實作
+```
+   public class Dog extends animal implements interfaceName, ....(可實作多個){
+       public void Hello(){}
+       public void World(){} // 就直接實作
+}   
+```
+
