@@ -7,7 +7,7 @@
 
 * **特色** : 開發過程中[強調必須要有完整的規劃，分析，設計，測試]()，**階段結束前**必須經過[確認，驗證或測試，完全成功才會進入下一階段]()作為管理控制的手段
 
-* [**適性**](https://github.com/Ian-Liu-1990/Systems-Analysis-Design/wiki/Chapter-2-%E8%B3%87%E8%A8%8A%E7%B3%BB%E7%B5%B1%E9%96%8B%E7%99%BC%E6%A8%A1%E5%BC%8F/_edit#%E6%A8%A1%E5%BC%8F%E6%AF%94%E8%BC%83)
+* [**適性**](https://github.com/Ian-Liu-1990/Systems-Analysis-Design/wiki/Chapter-2-%E8%B3%87%E8%A8%8A%E7%B3%BB%E7%B5%B1%E9%96%8B%E7%99%BC%E6%A8%A1%E5%BC%8F#%E6%A8%A1%E5%BC%8F%E6%AF%94%E8%BC%83)
 
 ## 2. 漸增模式
 * **定義** : 系統開發的**需求被切割成數個子需求**，[每個部分需求制訂成一個週期]()
@@ -18,7 +18,7 @@
 
 * **特色** : 每一個**週期獨立依序或同步開發**，增加新功能，模組或子系統，[子系統不再如同瀑布一樣"需全部同時完成"，而是分好幾個週期，每個週期就是一個新版本]()
 
-* [**適性**](https://github.com/Ian-Liu-1990/Systems-Analysis-Design/wiki/Chapter-2-%E8%B3%87%E8%A8%8A%E7%B3%BB%E7%B5%B1%E9%96%8B%E7%99%BC%E6%A8%A1%E5%BC%8F/_edit#%E6%A8%A1%E5%BC%8F%E6%AF%94%E8%BC%83)
+* [**適性**](https://github.com/Ian-Liu-1990/Systems-Analysis-Design/wiki/Chapter-2-%E8%B3%87%E8%A8%8A%E7%B3%BB%E7%B5%B1%E9%96%8B%E7%99%BC%E6%A8%A1%E5%BC%8F#%E6%A8%A1%E5%BC%8F%E6%AF%94%E8%BC%83)
 
 ## 3. 雛型模式
 * **定義** : [整個專案生命週期間，需求可能會不斷的改變，**針對使用者需求明確清楚得部分，開發人員依分析，設計與實施等步驟快速開發一個雛形**]()
@@ -28,7 +28,7 @@
 ### 用後丟棄式策略
 * **定義** : 一種快而粗糙的方式建立雛形，[促使使用者與之互動來"決定需求項目"，或"允許資訊人員藉以研發問題之解決與資訊科技之應用"]()。各種**操作雛形的回饋**被作為修改需求規格的參考，成為資訊人員探索問題與檢討科技應用的可行性
 
-* [**適性**](https://github.com/Ian-Liu-1990/Systems-Analysis-Design/wiki/Chapter-2-%E8%B3%87%E8%A8%8A%E7%B3%BB%E7%B5%B1%E9%96%8B%E7%99%BC%E6%A8%A1%E5%BC%8F/_edit#%E6%A8%A1%E5%BC%8F%E6%AF%94%E8%BC%83)
+* [**適性**](https://github.com/Ian-Liu-1990/Systems-Analysis-Design/wiki/Chapter-2-%E8%B3%87%E8%A8%8A%E7%B3%BB%E7%B5%B1%E9%96%8B%E7%99%BC%E6%A8%A1%E5%BC%8F#%E6%A8%A1%E5%BC%8F%E6%AF%94%E8%BC%83)
 
 ---------------------------------------------
 ## 模式比較
