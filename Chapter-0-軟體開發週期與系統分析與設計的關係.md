@@ -1,7 +1,7 @@
 ## 系統或軟體開發生命週期(System/Software Development Life Cycle,SDLC)
 * **依照９６年考題分為５個階段**
 
-### １. **Planning** : 確定軟體的**１發現與定義問題，２確立專案範圍，系統目標與實質利益，３擬定專案計畫書** 
+### １. **Planning** : １[發現(軟體的)"問題並定義"]()(問題)，２[確立"專案範圍"，系統"目標與實質利益"]()，３[擬定"專案計畫書"]() 
 * 適當資訊[**系統開發模式**](https://github.com/Ian-Liu-1990/Systems-Analysis-Design/wiki/Chapter-2-%E8%B3%87%E8%A8%8A%E7%B3%BB%E7%B5%B1%E9%96%8B%E7%99%BC%E6%A8%A1%E5%BC%8F)選擇－８種模式(瀑布-漸進-雛形-...)
 
 ### ２. **Analysis** : 對軟體**需要實現的各個功能**[進行詳細分析]()
