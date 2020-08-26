@@ -16,7 +16,8 @@
     
         2. **需求轉換** : 
             * **結構化** - 需求表達工具[(環境圖，流程圖，藍圖和資料詞彙，詳)](https://github.com/Ian-Liu-1990/Systems-Analysis-Design/wiki/Chapter-3-%E7%B5%90%E6%A7%8B%E5%8C%96%E9%9C%80%E6%B1%82%E5%88%86%E6%9E%90)[必背]，作為**系統分析的基礎**
-            * **物件導向分析與設計** - 需求表達工具[(使用個案圖，活動圖，藍圖和資料詞彙)，詳](https://github.com/Ian-Liu-1990/Systems-Analysis-Design/wiki/Chapter-10-%E4%BD%BF%E7%94%A8%E5%80%8B%E6%A1%88%E8%88%87%E6%B4%BB%E5%8B%95%E5%9C%96%E5%A1%91%E6%A8%A1)，作為**系統分析的基礎**
+            * **物件導向** - 需求表達工具[(使用個案圖，活動圖，藍圖和資料詞彙)，詳](https://github.com/Ian-Liu-1990/Systems-Analysis-Design/wiki/Chapter-10-%E4%BD%BF%E7%94%A8%E5%80%8B%E6%A1%88%E8%88%87%E6%B4%BB%E5%8B%95%E5%9C%96%E5%A1%91%E6%A8%A1)，作為**系統分析的基礎**
+            * [**結構化與物件導向需求轉換工具比較**]()
 
     * **圍繞[３個主要活動]()**
         1.  **需求判斷** :
