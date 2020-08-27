@@ -1,0 +1,1 @@
+## [應用系統觀點-[詳-資訊管理]](https://github.com/Ian-Liu-1990/Information-Management/wiki/Chapter-5-%E6%87%89%E7%94%A8%E7%B3%BB%E7%B5%B1%E8%A7%80%E9%BB%9E-%5B%E8%B3%87%E8%A8%8A%E7%B3%BB%E7%B5%B1%E5%88%86%E9%A1%9E%E8%88%87%E6%9E%B6%E6%A7%8B%5D)
