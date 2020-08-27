@@ -55,10 +55,10 @@
        3. [**繼承 - is a ，特殊化(由上而下)，一般化(由下而上)**]()
        4. [**多型 - 同名異式(Polymorphism)，負載(Overload)**]()
 
-2. [軟體測試](https://github.com/Ian-Liu-1990/Systems-Analysis-Design/wiki/Chapter-4-%E7%B5%90%E6%A7%8B%E5%8C%96%E6%8A%80%E8%A1%93#%E8%BB%9F%E9%AB%94%E6%B8%AC%E8%A9%A6%E4%BD%95%E7%82%BA%E8%BB%9F%E9%AB%94%E6%B8%AC%E8%A9%A6-)
+2. [**軟體測試**](https://github.com/Ian-Liu-1990/Systems-Analysis-Design/wiki/Chapter-4-%E7%B5%90%E6%A7%8B%E5%8C%96%E6%8A%80%E8%A1%93#%E8%BB%9F%E9%AB%94%E6%B8%AC%E8%A9%A6%E4%BD%95%E7%82%BA%E8%BB%9F%E9%AB%94%E6%B8%AC%E8%A9%A6-)
      
 ### ５. **Maintains** : 系統上線與往後日常運作監控
-1. **系統導入** : 系統正式上線，有[不同導入策略**促使與現有系統整合**，相互協同完成工作]() 
+1. **系統導入** : 系統正式上線，有[不同導入策略**促使與現有系統整合**，相互協同完成工作-詳-資訊管理](https://github.com/Ian-Liu-1990/Information-Management/wiki/Chapter-14-%E7%B3%BB%E7%B5%B1%E9%96%8B%E7%99%BC%E8%A7%80%E9%BB%9E%5BWEB-Service%5D#sdlc%E5%AF%A6%E4%BD%9C%E9%9A%8E%E6%AE%B5-%E7%B3%BB%E7%B5%B1%E5%B0%8E%E5%85%A5) 
 
 2. **系統維護** : **[重新檢視此解決方案，評估新系統是否有非預期的錯誤，是否有達成原先之目標，以決定是否需要在修正或強化]()。**
 **軟，硬體，安全性，效率和更正錯誤都是檢視項目。**
