@@ -23,7 +23,7 @@ public class SubClassName extends SupperClassName{
   public abstract void Hello();
 ```
 
-## 不用允許多重繼承，Interface與implements
+## 不允許多重繼承，Interface與implements
 * 語法:
 ```java
   public interface interfaceName{
