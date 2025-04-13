@@ -75,3 +75,11 @@
 * 在 `db.changelog-master.yaml` (或 `.xml`) 檔案中，使用 `<changeSet>` 標籤定義您的資料庫結構變更 (例如創建表單、新增欄位等)。
 * 使用 Maven Liquibase 插件的 `liquibase:update` 目標來將這些變更應用到您的 PostgreSQL 資料庫。
 * 使用 `liquibase:rollback` 目標來回滾之前的變更。
+
+核心概念回顧：
+
+Changelog： Liquibase 的核心，是一個記錄資料庫結構變更歷史的文件（通常是 .yaml 或 .xml 檔案）。
+Changeset： Changelog 中的基本單元，代表對資料庫結構的一次獨立變更。每個 changeset 都有唯一的 id 和 author，用於追蹤。
+Change： Changeset 內部包含一個或多個 change 標籤，每個 change 代表一個具體的資料庫操作（例如創建表格、新增欄位）。
+DATABASECHANGELOG 表格： Liquibase 會在您的資料庫中自動創建這個表格，用於追蹤哪些 changeset 已經被應用。
+Maven Liquibase 插件： 我們在 pom.xml 中引入的工具，讓您可以在 Maven 的生命週期中執行 Liquibase 命令。
