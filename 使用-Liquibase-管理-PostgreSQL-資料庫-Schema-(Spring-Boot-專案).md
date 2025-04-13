@@ -4,9 +4,9 @@
 
 **先決條件：**
 
-1.  **PostgreSQL 已安裝並運行。**
+1.  **PostgreSQL 已安裝並運行(16.8)。**
 2.  **IntelliJ IDEA 已安裝。**
-3.  **Java Development Kit (JDK) 已安裝。**
+3.  **Java Development Kit (JDK) 已安裝(JAVA 17)。**
 
 **步驟：**
 
